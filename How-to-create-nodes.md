@@ -1,5 +1,3 @@
-Test asd asd asd
-
 ```java
     @NodeDeclaration
     public static final INode nodeEcho = Node.builder()
@@ -13,3 +11,4 @@ Test asd asd asd
                     .build())
             .build();
 ```
+
